@@ -20,3 +20,8 @@ PostgreSQL on relaaatio- ja tapahtumakäsittelytietokantapalvelin, joka tukee us
 | VO IP | VO portti | Läh. IP | Läh. Portti | Muunnettu VO IP | Muunnettu VO Portti | Muunnettu läh IP | Muunnettu läh Portti | 
 |---|---|---|---|---|---|---|---|
 52.85.49.38 | 447 | 192.168.253.216 | 51887 | 52.85.49.38 | 447 | 86.38.83.138 | 60000
+52.85.49.38 | 447 | 192.168.253.100 | 4201 | 52.85.49.38 | 447 | 86.38.83.138 | 60001
+
+Taulukossa opettajan kone ja toinen kone ovat muodostaneet yhteyden iltalehden sivuille. Iltalehden palvelin lähettää vastauksen NAT-Palvelimen julkiseen Ip-osoitteeseen  `86.38.83.138`. Kun vastauspaketti tulee taulukosta voidaan lukea alkuperäisen lähettäjän IP-osoite ja porttinumero, johon NAT-palvelin sitten lähettää iltalehdele saamansa viestin. 
+
+Menetelmästä käytetään yleisesti nimitystä dynaaminen NAT. Joskus organisaatio haluaa palvelimen sisäverkkoon jolloin se on saavutettavissa ns. staattisen NAT:n avulla. Menetelmästä käytetään myös nimitystä port forwarding.  
