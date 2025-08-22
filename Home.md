@@ -16,3 +16,7 @@ Django on python-pohjainen kehitysympäristö web-sovellusten tekemiseen. Django
 
 ## PostgreSQL
 PostgreSQL on relaaatio- ja tapahtumakäsittelytietokantapalvelin, joka tukee useita eri ohjelmointikieliä. Se toimii useiden eri sovellusten tietovarastona ja siihen on saatavilla monia laajennuksia, kuten **PostGIS**, joka on yleisin paikkatietojen käsitteleyyn kaytetty työkalu.
+
+| VO IP | VO portti | Läh. IP | Läh. Portti | Muunnettu VO IP | Muunnettu VO Portti | Muunnettu läh IP | Muunnettu läh Portti | 
+|---|---|---|---|---|---|---|---|
+52.85.49.38 | 447 | 192.168.253.216 | 51887 | 52.85.49.38 | 447 | 86.38.83.138 | 60000
