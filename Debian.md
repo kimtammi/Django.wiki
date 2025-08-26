@@ -17,3 +17,11 @@ Käyttöjärjestelmän asennuksessa käytettiin seuraavia asetuksia.
 * Ensimmäinen käyttäjä tunnus: `kimt`
 * Ensimmäisen käyttäjän salasana: Q2werty7
 * Levyosiointi: Koko levy ja luodaan LVM asetukset, levyä ei salata. -> sda tiedostojärjestelmä ext4
+
+Asennuksessa lisätään automaattisesti òpen-vm-tools`virtuaalikoneeseen. 
+
+## Kiinteät IP-asetukset
+
+* Ip-osoite: 192.168.196.100 (VMWare NAT-verkon reititin)
+* Reititin: 192.168.196.2 (VMWare NAT-verkon DNS)
+* DNS-palvelin: 
