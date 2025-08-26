@@ -15,3 +15,4 @@ Asennuksen onnistumisen voi tarkistaa komennolla `systemctl status postrsql`.
 Kun palvelin on asennettu käyttöjärjestelmään on lisätty `postgres`-käyttäjätunnus. Se on tietokantapalvelimen käyttäjätunnus. Asennuksessa tunnukselle ei ole määritelty salasanaa. Se määritellään komennolla `passwd postgres. Ohjelma kysyy salasanan, joksi annettiin `Q2werty7. 
 
 Tunnuksen tominnan voi testata vaihtamalla käyttäjätunnuksesksi `postgres`ja käyttää **psql**. Käyttäjätunnus vaihdetaan komennoolla `su postgres`.
+ Testaamisenn voi tehdä avaamalla konsoli komennolla `psql` ja listaamalla tietokannat komennolla `\l. SQL-konsolista voi poistua komenolla `\q`
