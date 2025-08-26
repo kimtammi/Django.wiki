@@ -6,5 +6,14 @@ Koneeseen asennettiin Debian 13.0.0 Linux Debian.org:n viralliselta [Lataussivul
 
 Käyttöjärjestelmän asennuksessa käytettiin seuraavia asetuksia.
 
-* Maa-asetus suomi
-* Näppäimistö asetus suomi
+* Maa-asetus: Suomi
+* Näppäimistö asetus: Suomi
+* Sijainta: Suomi
+* koneen nimi: Debian
+* Verkon nimi: django.intra
+* Root tunnus: `root`
+* Root-tunnuksen salasana: `Q2werty7`
+* Ensimmäinen käyttäjä: `Kim Tammi`
+* Ensimmäinen käyttäjä tunnus: `kimt`
+* Ensimmäisen käyttäjän salasana: Q2werty7
+* Levyosiointi: Koko levy ja luodaan LVM asetukset, levyä ei salata. -> sda tiedostojärjestelmä ext4
