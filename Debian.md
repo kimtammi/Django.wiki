@@ -33,8 +33,8 @@ DNS-palvelin: 192.168.196.2 (VMWare NAT-verkon DNS)
 IPv6 poistettu käytöstä
 💡 Oikea tietokone eli VMWare Host käyttää IP-osoitetta 192.168.196.1 liikennöidessään NAT-verkkoon.
 
-##Alkutoimet pääkäyttäjänä
-Debian-koneen käyttäminen edellyttää pääkäyttöoikeuksia. Kun koneeseen on kirjauduttu ensimmäisen käyttäjän tunnuksella, käyttöoikeudet eivät riitä sovellusten tai asennuspakettien lisäämiseen. Komennolla `su -l´ ja antamalla `root`-tunnuksen salasana. Monissa ohjeissa asennukset tehdään tavallisena käyttäjänä, joka käyttää pääkäyttäjän oikeuksia. Tällöin asennuskomennot alkavat komenolla `sudo` (super user do).
+## Alkutoimet pääkäyttäjänä
+Debian-koneen käyttäminen edellyttää pääkäyttöoikeuksia. Kun koneeseen on kirjauduttu ensimmäisen käyttäjän tunnuksella, käyttöoikeudet eivät riitä sovellusten tai asennuspakettien lisäämiseen. Komennolla `su -l` ja antamalla `root`-tunnuksen salasana. Monissa ohjeissa asennukset tehdään tavallisena käyttäjänä, joka käyttää pääkäyttäjän oikeuksia. Tällöin asennuskomennot alkavat komenolla `sudo` (super user do).
 
-###Sudoers-ryhmä
+### Sudoers-ryhmä
 Ensimmäisen käyttäjän kimt lisääminen Sudoers-ryhmään tehdään komennolla: usermod -aG sudo kimt. Toinen vaihtoehto on sudo adduser mikav. Lisäyksen jälkeen kone on käynnistettävä uudelleen, jotta muutos astuu voimaan.
