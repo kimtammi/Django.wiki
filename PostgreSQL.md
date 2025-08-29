@@ -16,3 +16,17 @@ Kun palvelin on asennettu käyttöjärjestelmään on lisätty `postgres`-käytt
 
 Tunnuksen tominnan voi testata vaihtamalla käyttäjätunnuksesksi `postgres`ja käyttää **psql**. Käyttäjätunnus vaihdetaan komennoolla `su postgres`.
  Testaamisenn voi tehdä avaamalla konsoli komennolla `psql` ja listaamalla tietokannat komennolla `\l. Tietokantalistan saa suljettua komennolla `\q` SQL-konsolista voi poistua komenolla `exit`
+
+```
+                                                      List of databases
+   Name    |   Owner   | Encoding | Locale Provider |   Collate   |    Ctype    | Locale | ICU Rules |   Access privileges   
+-----------+-----------+----------+-----------------+-------------+-------------+--------+-----------+-----------------------
+ postgres  | postgres  | UTF8     | libc            | fi_FI.UTF-8 | fi_FI.UTF-8 |        |           | 
+ template0 | postgres  | UTF8     | libc            | fi_FI.UTF-8 | fi_FI.UTF-8 |        |           | =c/postgres          +
+           |           |          |                 |             |             |        |           | postgres=CTc/postgres
+ template1 | postgres  | UTF8     | libc            | fi_FI.UTF-8 | fi_FI.UTF-8 |        |           | =c/postgres          +
+           |           |          |                 |             |             |        |           | postgres=CTc/postgres
+ varasto   | stockuser | UTF8     | libc            | fi_FI.UTF-8 | fi_FI.UTF-8 |        |           | 
+(4 rows)
+
+``` 
