@@ -30,3 +30,13 @@ Tunnuksen tominnan voi testata vaihtamalla käyttäjätunnuksesksi `postgres`ja 
 (4 rows)
 
 ``` 
+Tulosteessa näkyvät hallintatietokanta `postgres` sekä mallitietokannat, joiden aakkostusasetukset (collate) on suomalaisen standardin mukaiset. Viimeisessä sarakkeessa näkyvät käyttöoikeudet.
+
+## Django-tietokannan luominen
+Django-sovellusta varten luodaan tietokanta `varasto` ja sovellusta varten käyttäjärooli `stockuser`. Luonti tapahtuu seuraavilla komennoilla:
+```
+CREATE USER stockuser WITH PASSWORD 'Q2werty7';
+CREATE DATABASE varasto;
+ALTER DATABASE varasto OWNER TO stockuser;
+GRANT ALL PRIVILEGES ON DATABASE varasto TO postgres;
+```
