@@ -1,0 +1,43 @@
+# Python-tulkki
+
+Debianissa Python 3 -tulkki on valmiiksi asennettuna. Valmiissa asennuksessa ei kuitenkaan ole kaikkia Pyhton-ympäsristöön liittyviä komponentteja. Seuraavat komponentit on asennettava erikseen:
+
+* Git-komennot
+* Pip-pakettien hallintasovellus
+* Virtuaaliympäristön luontikomento
+
+Sovellusta varten luodaan hakemisto, johon Github-repositoriossa oleva ohjelmakoodi kloonataan. Hakemisto voidaan tehdä ensimmäisen käyttäjän kotihakemiston alle. Lähdekoodi on repositoriossa https://github.com/dildorababaerova/varasto.
+
+Jos koneeseen ei ole aiemmin listty git-repositorioita, pitää asentaa git. Asennus tehdään pääkäyttäjänä komennolla `apt install git`.
+
+Varsinainen kloonaus tehdään komennolla `git clone https://github.com/dildorababaerova/varasto`
+
+⚠️ Jos repositorio ei ole julkinen, kloonaaminen ei onnistu. Yksityisessä repositoriossa olevan koodin kloonaaminen edellyttää tunnisteen generoimisen. Generoitu tunniste (token) luodaan Githubissa ja se annetaan asentajalle. Asentaja kloonaa repositorion komennolla git clone https://KÄYTTÄJÄTUNNUS:TOKEN@github.com/KÄYTTÄJÄTUNNUS/repositorionnimi.git. Tunnisteen voi luoda omissa asetuksissa: https://github.com/settings/personal-access-tokens. Käytettävissä on kaksi erillaista versiota: yksinkertainen classic ja Fine grained, jossa on mahdollisuus tarkemmin määritellä oikeuksia ja niiden voimassaoloaikaa.
+
+Debian 13:ssa ei ole oletuksena Pythonin pakettienhallintasovellusta. Se asennetaan komennolla `apt install python3-pip`.
+
+## Python-virtuaaliympäristö
+Jotta Django-sovelluksen käyttämät Python kirjastot eivät vaikuttaisi koko koneen Python-tulkiin, luodaan virtuaaliympäristö venv, johon asennetaan sovelluksen tulkki ja tarvittavat riippuvuudet. `Venv`:n luominen edellyttää myös asennuksen apt:n kautta: `apt install python3-venv`. Jos virtuaaliympäristö halutaan piilottaa tahattomilta muutoksilta hakemiston nimen eteen lisätään piste `.`
+
+Kun paketti on asennettu luodaan virtuaaliympäristö komennolla `python3 -m venv .venv` Tämä luo piilohakemiston `.venv`, josta löytyvät tulkin lisäksi pip-komennolla asennettavat kirjastot. Virtuaaliympäristö aktivoidaan komennolla `source` .`venv/bin/activate`.
+
+## Django
+Asennetaan riippuvuudet komennolla `pip install -r requirements.txt`.
+
+💡 Jos halutaan ladata jokin muu kuin päähaara (main, master tms.), voidaan suorittaa haaran vaihto komennolla: `git checkout development` .
+
+Tietokantyhteden parametrit
+Tietokantayhteyden muodostaminen vaatii yhteysmerkkijonon määrittelyn. Django käyttää .`env`-tiedostoa yhteysmerkkijonon osien tallentamiseen. Koska sovelluskehittäjä ei välttämättä tiedä etukäteen PostgreSQL-palvelimen tietoja, luodaan .`env`-tiedosto samaan hakemistoon, jossa `manage.py`-tiedosto sijaitsee. Tässä tapauksessa projektin juurihakemistoon. Tiedostoon määritellään palvelimen, tietokannan ja käyttäjätunnuksen tiedot:
+
+`DB_NAME=varasto
+DB_USER=stockuser
+DB_PASSWORD=Q2werty7
+DB_HOST=localhost
+DB_PORT=5432`
+
+## Migraatio ja palvelimen käynnistys
+Sovellus luo tietokantaobjektit ja tekee tarvittavat asetukset komennolla `python manage.py migrate`. Migraation jälkeen palvelin on käynnistettävä uudelleen. Tämän jälkeen voidaan kokeilla palvelimen käynnistystä sovelluskehittäjämoodissa komennolla python manage.py runserver.
+
+Palvelin pysäytetään konsolista komennolla ctrl+ C.
+
+Palvelimen käynnistymisen voi varmistaa avaamalla sen selaimella osoitteesta localhost:8000. Avautuvan sivun pitää näyttää seuraavalta:
