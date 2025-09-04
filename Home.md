@@ -25,3 +25,10 @@ PostgreSQL on relaaatio- ja tapahtumakäsittelytietokantapalvelin, joka tukee us
 Taulukossa opettajan kone ja toinen kone ovat muodostaneet yhteyden iltalehden sivuille. Iltalehden palvelin lähettää vastauksen NAT-Palvelimen julkiseen Ip-osoitteeseen  `86.38.83.138`. Kun vastauspaketti tulee taulukosta voidaan lukea alkuperäisen lähettäjän IP-osoite ja porttinumero, johon NAT-palvelin sitten lähettää iltalehdele saamansa viestin. 
 
 Menetelmästä käytetään yleisesti nimitystä dynaaminen NAT. Joskus organisaatio haluaa palvelimen sisäverkkoon jolloin se on saavutettavissa ns. staattisen NAT:n avulla. Menetelmästä käytetään myös nimitystä port forwarding.  
+
+
+(.venv) mikav@debian:~/varasto$ gunicorn order_from_stock.wsgi:application
+[2025-09-02 11:20:23 +0300] [83136] [INFO] Starting gunicorn 23.0.0
+[2025-09-02 11:20:23 +0300] [83136] [INFO] Listening at: http://127.0.0.1:8000 (83136)
+[2025-09-02 11:20:23 +0300] [83136] [INFO] Using worker: sync
+[2025-09-02 11:20:23 +0300] [83137] [INFO] Booting worker with pid: 83137
